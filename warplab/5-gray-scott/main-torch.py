@@ -1,7 +1,7 @@
 import torch
 
-from timed import timed
-from show import show
+from warplab.utils.timed import timed
+from warplab.utils.show import show
 from init import init
 
 @timed

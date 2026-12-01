@@ -9,7 +9,15 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "cupti-python>=13.2.0",
+    "matplotlib>=3.11.2",
     "numpy>=2.5.5",
     "nvidia-cutlass-dsl>=4.8.1",
     "torch>=2.15.0",
 ]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["warplab"]

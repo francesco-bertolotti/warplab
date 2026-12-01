@@ -3,8 +3,8 @@ import cutlass
 import torch
 
 from init import init
-from show import show
-from timed import timed
+from warplab.utils.show import show
+from warplab.utils.timed import timed
 
 @cutlass.cute.kernel
 def kernel_gray_scott(
